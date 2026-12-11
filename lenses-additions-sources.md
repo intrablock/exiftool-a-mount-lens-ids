@@ -55,7 +55,7 @@
 24.8 = Sigma AF 24-135mm F2.8-4.5          （帖中 24.9 同名）
 25.6 = Sigma 24-70mm F2.8 EX DG Macro      （帖中 25.1 同名）
 25.7 = Sigma 105mm F2.8 EX DG Macro        （帖中同号同名）
-128.29 = Sigma AF 120-400mm F4.5-5.6 DG APO HSM （帖中 128.7 同名）
+128.28 = Sigma AF 120-400mm F4.5-5.6 DG APO HSM （帖中 128.7 同名）
 45771 = Vivitar AF 60-300mm F4.0-5.6       （帖中同号同名）
 
 1072 = Minolta/Sony AF 2x APO (D)          （帖中两条合并）

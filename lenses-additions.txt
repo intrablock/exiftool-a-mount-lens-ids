@@ -3,7 +3,7 @@
 25.6 = Sigma 24-70mm F2.8 EX DG Macro
 25.7 = Sigma 105mm F2.8 EX DG Macro
 25.8 = Sigma 28mm F1.8 EX DG Aspherical Macro
-128.29 = Sigma AF 120-400mm F4.5-5.6 DG APO HSM
+128.28 = Sigma AF 120-400mm F4.5-5.6 DG APO HSM
 129.3 = Tamron AF 80-210mm F4.5-5.6
 129.4 = Tamron SP AF 28-105mm F2.8 LD Aspherical IF
 1072 = Minolta/Sony AF 2x APO (D)
