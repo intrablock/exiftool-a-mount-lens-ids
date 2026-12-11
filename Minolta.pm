@@ -398,16 +398,10 @@ $VERSION = '2.89';
     255.7 => 'Tamron SP AF 70-200mm F2.8 Di LD IF Macro', #22 (Model A001)
     255.8 => 'Tamron SP AF 28-75mm F2.8 XR Di LD Aspherical IF', #24 (Model A09)
     255.9 => 'Tamron AF 90-300mm F4.5-5.6 Telemacro', #Fredrik Agert
-    # not sure, tele converter id from alphalensinfo 
-    1072 => 'Minolta/Sony AF 2x APO (D)',
-    1080 => 'Minolta AF 2x APO II',
-    1136 => 'Minolta/Sony AF 1.4x APO (D)',
-    1144 => 'Minolta AF 1.4x APO II',
     18688 => 'Sigma MC-11 SA-E Mount Converter with not-supported Sigma lens',
     # The MC-11 SA-E Mount Converter uses this 18688 offset for not-supported SIGMA mount lenses.
     # The MC-11 EF-E Mount Converter uses the 61184 offset for not-supported CANON mount lenses, as also used by Metabones.
     # Both MC-11 SA-E and EF-E Mount Converters use the 504xx LensType2 values for supported SA-mount or EF-mount Sigma lenses.
-    19830 => 'Sigma MC-11?',
     23040 => 'Tokina SD AF 70-210mm F4-5.6',
     25501 => 'Minolta AF 50mm F1.7', #7
     25511 => 'Minolta AF 35-70mm F4 or Other Lens',
@@ -569,7 +563,6 @@ $VERSION = '2.89';
     # the metabones adapter translates Canon L -> G, II -> II, USM -> SSM, IS -> OSS (ref JR)
     # This offset is used by Metabones, Fotodiox, Sigma MC-11 EF-E and Viltrox Canon EF adapters.
     61184 => 'Canon EF Adapter', #JR (to this, add Canon LensType)
-    61357 => 'Metabones Adapter?',
     # 65280 = 0xff00
     65280 => 'Sigma 16mm F2.8 Filtermatic Fisheye', #IB
     # all M42-type lenses give a value of 65535 (and FocalLength=0, FNumber=1)
