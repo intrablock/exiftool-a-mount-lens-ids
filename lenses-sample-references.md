@@ -1,9 +1,10 @@
-# 实拍样张引用
+# 实拍样张引用 Sample Photo References
 
-镜头 ID 实拍样张佐证。只引用照片页链接，不嵌入、不转载照片本体。
+镜头 ID 实拍样张佐证。只引用照片页链接，不嵌入、不转载照片本体。Sample photos backing the lens IDs. Links only — photos are not embedded or redistributed.
 
-| ID | 镜头名 | 许可 | 样张链接 |
+| ID | 镜头名 Lens | 许可 License | 样张链接 Sample |
 |---|---|---|---|
+| 24.5 | Sigma 18-125mm F3.5-5.6 DC | © pccoder0520, All Rights Reserved | https://www.flickr.com/photos/pccoder0520/7993454381/ |
 | 25.8 | Sigma 28mm F1.8 EX DG Aspherical Macro | © andyhough, All Rights Reserved | https://www.flickr.com/photos/andyhough/14687020167/ |
 | 30.1 | Sigma AF 10-20mm F4-5.6 EX DC | © turnipfarmer, All Rights Reserved | https://www.flickr.com/photos/turnipfarmer/9261597768/ |
 | 128.11 | Sigma 24-70mm F2.8 IF EX DG HSM | © steve_dewey, All Rights Reserved | https://www.flickr.com/photos/steve_dewey/32045114337/ |
@@ -21,8 +22,9 @@
 | 25661.5 | Sigma 21-35mm F3.5-4.2 | © 163227273@N02, All Rights Reserved | https://www.flickr.com/photos/163227273@N02/47797745821/ |
 | 25781.3 | Sigma 15mm F2.8 EX DG Fisheye | © fg62, All Rights Reserved | https://www.flickr.com/photos/fg62/40429587192/ |
 | 25781.3 | Sigma 15mm F2.8 Fisheye | © gmolzahn, All Rights Reserved | https://www.flickr.com/photos/gmolzahn/15242644704/ |
-| 45831 | Tamron AF Telemacro 90-300 4.5-5.6 | 论坛引用（DPReview） | https://www.dpreview.com/forums/threads/tamron-90-300-telemacro-4-5-5-6.3381393/ |
+| 45831 | Tamron AF Telemacro 90-300 4.5-5.6 | 论坛引用 Forum post (DPReview) | https://www.dpreview.com/forums/threads/tamron-90-300-telemacro-4-5-5-6.3381393/ |
 | 45841 | Tamron SP 90mm AF F2.5 | © 142276056@N02, All Rights Reserved | https://www.flickr.com/photos/142276056@N02/51099908593/ |
 
----
 
+---
+> Thanks to all photographers for sharing their work. All linked photos belong to their respective authors. If there is any copyright issue, please contact us.

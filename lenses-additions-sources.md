@@ -1,3 +1,5 @@
+[中文](lenses-additions-sources.md) | [English](lenses-additions-sources.en.md)
+
 # 新增与修正 LensType ID 及来源说明
 
 本文档说明 [lenses-additions.txt](./lenses-additions.txt) 中 **32 条新增** LensType ID（另含 **1 条修正**）的来源渠道与佐证情况。
@@ -7,9 +9,9 @@
 | 渠道 | 说明 |
 |---|---|
 | **A. Actually tested** | 实拍样张 EXIF 实测（exiftool 解析 Sony:LensType + 拍摄器材对照） |
-| **B. samples from others** | 来自他人样张 / 外部资料的后期补充（原始来源记录不完整，待补证） |
+| **B. Samples from others** | 来自他人样张 / 外部资料的后期补充（原始来源记录不完整，待补证） |
 | **C. Fotofoorum 帖子** | [fotofoorum.ee/viewtopic.php?t=4408](http://fotofoorum.ee/viewtopic.php?t=4408)，看起来是 alphalensinfo 的一个早期版本（alphalensinfo 原始 lens 数据表 lenses.txt 发布于 `http://www.equational.org/importphotos/lenses.txt`，**该网址已挂**，只有缓存） |
-| **D. dyxum 数据库** | [dyxum.com/lenses/lensesmkrid.asp](https://www.dyxum.com/lenses/lensesmkrid.asp)，部分不准确，需要甄别 |
+| **D. Dyxum 数据库** | [dyxum.com/lenses/lensesmkrid.asp](https://www.dyxum.com/lenses/lensesmkrid.asp)，部分不准确，需要甄别 |
 
 
 注：本表采用fotofoorum.ee 帖子`id = name` 行格式与 `x.y` 子键方案；子键序号采用连续登记，故与来源不完全一致，按镜头名对应；贴牌镜头不再添加
@@ -29,7 +31,7 @@
 25661.2 = Sigma AF 18-35mm F3.5-4.5 Aspherical
 ```
 
-## B. samples from others（他人样张，6 条）
+## B. Samples from others（他人样张，6 条）
 
 ```text
 25.8 = Sigma 28mm F1.8 EX DG Aspherical Macro
@@ -70,7 +72,7 @@
 - Tele converters不确定，[Minolta.pm](./Minolta.pm) 版暂不添加
 
 
-## D. dyxum 数据库直接对应（8 条）
+## D. Dyxum 数据库直接对应（8 条）
 
 ```text
 24.5 = Sigma 18-125mm F3.5-5.6 DC   （exiftool官方原为 Sigma DC 18-125mm F4-5,6 D）
