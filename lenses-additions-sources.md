@@ -1,6 +1,6 @@
 # 新增与修正 LensType ID 及来源说明
 
-本文档说明 [lenses-additions.txt](./lenses-additions.txt) 中 **30 条新增** LensType ID（另含 **1 条修正**）的来源渠道与佐证情况。
+本文档说明 [lenses-additions.txt](./lenses-additions.txt) 中 **32 条新增** LensType ID（另含 **1 条修正**）的来源渠道与佐证情况。
 
 修正或新增的 ID 来源有以下几个渠道：
 
@@ -33,8 +33,8 @@
 
 ```text
 25.8 = Sigma 28mm F1.8 EX DG Aspherical Macro
+25551.6 = Sigma AF-β 60-200mm F4-5.6
 25571.1 = Sigma 28mm F1.8 Aspherical High-Speed
-25611.12 = Sigma AF 500mm F7.2 APO
 25661.5 = Sigma 21-35mm F3.5-4.2
 
 19830 = Sigma MC-11?
@@ -43,10 +43,10 @@
 
 说明：
 
-- Adapter为按拍摄器材推断，故带 `?`
+- Adapter好像是offset + 其它卡口id，[Minolta.pm](./Minolta.pm) 版暂不添加
 - 欢迎有对应器材的影友提供样张确认
 
-## C. Fotofoorum 帖子（alphalensinfo 早期版本谱系，9 条）
+## C. Fotofoorum 帖子（alphalensinfo 早期版本谱系，10 条）
 
 [fotofoorum.ee 帖子 "Sonyle sobivad torud"](http://fotofoorum.ee/viewtopic.php?t=4408)（2010-11）中的镜头 ID 全表，从格式与消歧思路看是 [alphalensinfo](http://www.equational.org/importphotos/alphalensinfo.html) lens 数据表的一个早期版本——alphalensinfo 的 v0.9 文件头自述底表来自 ExifTool。
 
@@ -56,6 +56,7 @@
 25.6 = Sigma 24-70mm F2.8 EX DG Macro      （帖中 25.1 同名）
 25.7 = Sigma 105mm F2.8 EX DG Macro        （帖中同号同名）
 128.28 = Sigma AF 120-400mm F4.5-5.6 DG APO HSM （帖中 128.7 同名）
+25611.12 = Sigma AF 500mm F7.2 APO         （帖中 25611.9 同名）
 45771 = Vivitar AF 60-300mm F4.0-5.6       （帖中同号同名）
 
 1072 = Minolta/Sony AF 2x APO (D)          （帖中两条合并）
@@ -66,7 +67,7 @@
 
 说明：
 - 帖子的子键序号与本表（连续登记式）不完全一致，按镜头名对应，括号内为帖中对应形式
-- Tele converters不确定，Minolta.pm 版暂不添加
+- Tele converters不确定，[Minolta.pm](./Minolta.pm) 版暂不添加
 
 
 ## D. dyxum 数据库直接对应（8 条）

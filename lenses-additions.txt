@@ -18,6 +18,7 @@
 25531.5 = Sigma 28-200mm 3.8-5.6 UC Aspherical
 25551.4 = Sigma AF 75-200mm F3.8
 25551.5 = Sigma 70-210mm F2.8 APO
+25551.6 = Sigma AF-β 60-200mm F4-5.6
 25571.1 = Sigma 28mm F1.8 Aspherical High-Speed
 25611.11 = Sigma 135-400mm F4.5-5.6 APO Aspherical
 25611.12 = Sigma AF 500mm F7.2 APO

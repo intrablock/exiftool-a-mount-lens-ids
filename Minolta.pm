@@ -436,6 +436,7 @@ $VERSION = '2.89';
     25551.3 => 'Sigma 75-200mm F2.8-3.5', #22
     25551.4 => 'Sigma AF 75-200mm F3.8',
     25551.5 => 'Sigma 70-210mm F2.8 APO',
+    25551.6 => 'Sigma AF-¦Â 60-200mm F4-5.6',
     25561 => 'Minolta AF 135mm F2.8',
     25571 => 'Minolta/Sony AF 28mm F2.8', # Sony added (ref 18)
     # 25571 => 'Sony 28mm F2.8 (SAL28F28)', (ref 18/JR)
